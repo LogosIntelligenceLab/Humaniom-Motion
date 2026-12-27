@@ -266,7 +266,7 @@ The model estimates the motion of the person wearing the camera. Occlusion, blur
 
 ## <img src="assets/quote.svg" alt="" width="30">BibTeX
 
-If you use Humaniom-Motion in your research, please cite our paper.
+If you find Humaniom-Motion useful in your research, please cite the technical blog or the relevant papers.
 
 ```bibtex
 @misc{zeng_humaniom_motion,
